@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "WebFetch(domain:docs.sendgrid.com)",
+      "WebFetch(domain:razorpay.com)",
+      "WebFetch(domain:www.twilio.com)",
+      "WebFetch(domain:nodemailer.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(npm install:*)",
+      "Bash($null)",
+      "Bash(node -c:*)",
+      "Bash(public/screenshots/README.txt)",
+      "Bash(firebase deploy:*)",
+      "Bash(pip --version:*)",
+      "Bash(build_installer_pro.bat)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

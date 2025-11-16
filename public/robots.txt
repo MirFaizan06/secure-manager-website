@@ -1,0 +1,30 @@
+# robots.txt for VaultKeeper
+# https://vaultkeeper.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://vaultkeeper.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Block access to admin or private areas (if any in future)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow search engines to index all public pages
+Allow: /pricing
+Allow: /downloads
+Allow: /contact
+Allow: /shipping-policy
+Allow: /terms
+Allow: /refund-policy
+
+# Block specific bots (optional - uncomment if needed)
+# User-agent: AhrefsBot
+# Disallow: /
+#
+# User-agent: SemrushBot
+# Disallow: /
