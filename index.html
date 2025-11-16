@@ -16,6 +16,9 @@
     <link rel="icon" type="image/svg+xml" href="/vaultkeeper_logo.svg" />
     <link rel="apple-touch-icon" href="/vaultkeeper_logo.png" />
 
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://vaultkeeper.com/" />
@@ -49,10 +52,14 @@
     <!-- Performance -->
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <link rel="dns-prefetch" href="https://checkout.razorpay.com" />
-    <link rel="preconnect" href="https://checkout.razorpay.com" />
+    <link rel="preconnect" href="https://checkout.razorpay.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
 
-    <!-- Razorpay -->
-    <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+    <!-- Razorpay - Load async for better performance -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js" async></script>
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="/vaultkeeper_logo.png" as="image" type="image/png" />
   </head>
   <body>
     <div id="root"></div>

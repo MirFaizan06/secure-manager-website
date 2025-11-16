@@ -14,7 +14,8 @@
       "Bash(public/screenshots/README.txt)",
       "Bash(firebase deploy:*)",
       "Bash(pip --version:*)",
-      "Bash(build_installer_pro.bat)"
+      "Bash(build_installer_pro.bat)",
+      "Bash(npm run build:*)"
     ],
     "deny": [],
     "ask": []

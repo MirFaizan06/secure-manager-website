@@ -88,6 +88,8 @@ const Screenshots = () => {
                   <img
                     src={screenshot.image}
                     alt={screenshot.alt}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-300"
                     onError={(e) => {
                       e.target.style.display = 'none';

@@ -50,6 +50,9 @@ const Footer = () => {
                 <img
                   src="/vaultkeeper_logo.png"
                   alt="VaultKeeper Logo"
+                  width="48"
+                  height="48"
+                  loading="lazy"
                   className="h-12 w-auto object-contain"
                 />
               </motion.div>

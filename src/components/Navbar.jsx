@@ -61,6 +61,8 @@ export default function Navbar() {
                   <img
                     src="/vaultkeeper_logo.png"
                     alt="VaultKeeper Logo"
+                    width="40"
+                    height="40"
                     className="h-10 w-auto object-contain"
                   />
                 </motion.div>
